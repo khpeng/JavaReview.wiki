@@ -123,7 +123,9 @@ import java.util.*;
          Son's visiting property cannot more restrict than father.
      Overloading can have different parameters.
 
-  Ex: override
+  @Override
+
+  Ex: 
     class Dog{
         public void bark(){
             System.out.println("woof ");
