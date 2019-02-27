@@ -12,15 +12,22 @@ import java.util.*;
   
     Single Responsibility Principle:  easier to implement and prevents unexpected side-effects of future changes.
     
-    Open/Closed Principle: “Software entities (classes, modules, functions, etc.) should be open for extension, but  closed for modification.” (write robust, maintainable and reusable software components)
+    Open/Closed Principle: “Software entities (classes, modules, functions, etc.) should be open for extension,
+       but  closed for modification.” (write robust, maintainable and reusable software components)
         
-    Liskov Substitution Principle:  objects of a superclass shall be replaceable with objects of its subclasses without breaking the application.you can implement less restrictive validation rules, but you are not allowed to enforce stricter ones in your subclass. 
+    Liskov Substitution Principle:  objects of a superclass shall be replaceable with objects of its subclasses without
+       breaking the application.you can implement less restrictive validation rules, but you are not allowed to enforce
+       stricter ones in your subclass. 
         
     Interface Segregation Principle: Clients should not be forced to depend upon interfaces that they do not use.
     
     ![p1](https://stackify.com/wp-content/uploads/2018/04/word-image-12.png)
     ![p2](https://stackify.com/wp-content/uploads/2018/04/word-image-13.png)
-    *The problem is that the CoffeeMachine interface will change if the signature of the brewFilterCoffee method of the BasicCoffeeMachine method changes. That will also require a change in the EspressoMachine class and all other classes that use the EspressoMachine, even so, the brewFilterCoffee method doesn’t provide any functionality and they don’t call it.
+
+    *The problem is that the CoffeeMachine interface will change if the signature of the brewFilterCoffee method of the
+       BasicCoffeeMachine method changes. That will also require a change in the EspressoMachine class and all other
+       classes that use the EspressoMachine, even so, the brewFilterCoffee method doesn’t provide any functionality and
+       they don’t call it.
     
     
     
@@ -92,9 +99,10 @@ import java.util.*;
     default -> same package
     public  -> same project
 
-   Static -> used in variable, method, block, nested class. can be accesssed before creating an object
-   static variable shared among all objects at class level.
-   static method static member can be accessed before  objects createdand and without reference to any objects
+    Static -> used in variable, method, block, nested class. can be accesssed before creating an object
+              static variable shared among all objects at class level.
+              static method static member can be accessed before  objects createdand and without reference to any
+              objects
 
   Restriction:
 
@@ -111,7 +119,8 @@ import java.util.*;
 
   Overide and Overload:
 
-     Overriding should overide method that have same parameters. child class method re-define parent class method. Son's visiting property cannot more restrict than father
+     Overriding should overide method that have same parameters. child class method re-define parent class method.
+         Son's visiting property cannot more restrict than father.
      Overloading can have different parameters.
 
   Ex: override
@@ -156,7 +165,8 @@ import java.util.*;
 
  Abstract:
   partial implement (not all methods have defination), only abstract class can contain abstract method,
-  which means, class must also be abstract, if it contains abstract method. If class extends, method has be override.
+     which means, class must also be abstract, if it contains abstract method. If class extends, method has be
+     override.
   Abstract class can extend another Java class and implement multiple Java interfaces.
   An abstract class may contain non-final variables. From Java 8, it can have default and static methods also.
   A Java abstract class can have class members like private, protected..
