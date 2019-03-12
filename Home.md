@@ -3,10 +3,19 @@ Welcome to the JavaReview wiki!
 # JavaReview
 
 
-import java.util.*;
 
+An applet is a Java program that runs in a Web browser
 
+Java source code is compiled down to bytecode by the Java compiler. The bytecode is executed by a Java Virtual Machine (JVM). 
 
+Object Oriented, Interpreted, Multi-threaded
+Static method can overload but not override.
+
+Object:
+    a runtime entity and its state are stored in fields and behavior are shown via methods. An Object is first declared, then instantiated and then it is initialized.
+
+Singleton class:
+     control object creation, limiting the number to one but allowing the flexibility to create more objects if the situation changes.
 
   Design Principle:
   
@@ -53,7 +62,9 @@ import java.util.*;
   OOP concept:
 
      Abstraction, encapsulation, inheritance and polymorphism
-
+     inheritance is the process where one object acquires the properties of another
+     Abstraction refers to the ability to make a class abstract in OOP. It helps to reduce the complexity and also improves the maintainability of the system.
+     Polymorphism is the ability of an object to take on many forms. The most common use of polymorphism in OOP occurs when a parent class reference is used to refer to a child class object.
 
 
   Data Type:
@@ -88,18 +99,30 @@ import java.util.*;
     str = str + str1;
     "str" will point to a new memory address instead of change the content in original address
 
-  StringBuffer is mutable, less resource.
+  StringBuffer is mutable, Recommended use in multi-thread programming.
 
-  StringBuilder is mutable, similar to StringBuffer. Recommended use in multi-thread programing.
+  StringBuilder is mutable, faster
+
+  Exception:
+    An exception is a problem that arises during the execution of a program. 
+    Checked exception that is typically a user error or a problem that cannot be foreseen by the programmer.
+    Run-time exception probably could have been avoided by the programmer.
+
+  Throws:
+     If a method does not handle a checked exception
+
 
 
   Key word:
 
     (encapsulation)
+    Acess Modifier
     private < default < public
     private -> same class
     default -> same package
     public  -> same project
+    Protected -> declared protected in a superclass can be accessed only by the subclasses in other package or any class within the package of the protected members' class.
+
 
     Static -> used in variable, method, block, nested class. can be accesssed before creating an object
               static variable shared among all objects at class level.
@@ -116,13 +139,14 @@ import java.util.*;
    cannot be inherited, value cannot be changed, cannot override and extends.
    Public static final int MAX; (global final variable)
 
-
+  Finalize():
+    called just before an object's final destruction by the garbage collector.
   (polymorphism)
 
-  Overide and Overload:
+  Override and Overload:
 
-     Overriding should overide method that have same parameters. child class method re-define parent class method.
-         Son's visiting property cannot more restrict than father.
+     Overriding should override method that has the same parameters. child class method re-define parent class method.
+         Son's visiting property cannot more restrictive than father.
      Overloading can have different parameters.
 
   @Override
@@ -151,6 +175,8 @@ import java.util.*;
     }
 
 
+  Package:
+    Packages are used in Java in-order to prevent naming conflicts, to control access, to make searching/locating and usage of classes, interfaces, enumerations and annotations, etc., easier.
 
  
   Abstract and Interface
@@ -159,6 +185,7 @@ import java.util.*;
   final, abstract native, abstract synchronized, abstract static, private strictfp
 
  Abstract:
+  These classes cannot be instantiated and are either partially implemented or not at all implemented.
   Abstract class can have abstract and non-abstract methods.
   An abstract class may contain non-final variables.
   Abstract class can have final, non-final, static and non-static variables.
@@ -274,6 +301,7 @@ import java.util.*;
  }
 
    Super:
+    If the method overrides its superclass's methods, overridden method can be invoked through the keyword super. It can be also used to refer to a hidden field.
     Use of super with variables
 
    Ex:
@@ -348,3 +376,6 @@ import java.util.*;
     A a = new A("string");
     or class A<T> implements Something<t>{}
     A<String> a = new A<String>();
+
+ Thread:
+     can be created by implementing Runnable interface, extending the Thread class.
