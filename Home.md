@@ -9,7 +9,7 @@ An applet is a Java program that runs in a Web browser
 Java source code is compiled down to bytecode by the Java compiler. The bytecode is executed by a Java Virtual Machine (JVM). 
 
 Object Oriented, Interpreted, Multi-threaded
-Static method can overload but not override since it's not associated with any instance of the class.
+Static method can overload but not override.
 
 Object:
     a runtime entity and its state are stored in fields and behavior are shown via methods. An Object is first declared, then instantiated and then it is initialized.
